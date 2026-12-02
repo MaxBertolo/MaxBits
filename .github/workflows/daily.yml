@@ -12,11 +12,11 @@ permissions:
 
 jobs:
   run-report:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           fetch-depth: 0   # serve la history completa per git push
 
@@ -26,7 +26,7 @@ jobs:
           sudo apt-get install -y wkhtmltopdf
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.11"
 
